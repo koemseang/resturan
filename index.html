@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="container top-bar-content">
+                <div class="contact-info">
+                    <span><i class="fas fa-phone"></i> +1 (555) 123-4567</span>
+                    <span><i class="fas fa-envelope"></i> info@premiernav.com</span>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Navbar container -->
+    <div class="group-container">
+        <nav>
+            <div class="logo">
+                <img src="./img/logo-1.png" alt="">
+
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#"><i class="fas fa-home"></i> HOME</a></li>
+                <li><a href="#">MENU</a></li>
+                <li><a href="#">ORDER</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="#">RESERVE</a></li>
+                <li class="more-dropdown">
+                    <a href="javascript:void(0)"><i class="fas fa-ellipsis-h"></i> MORE <i
+                            class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#"><i class="far fa-question-circle"></i> FAQ</a>
+                        <a href="#"><i class="fas fa-blog"></i> OUR BLOG</a>
+                        <a href="#"><i class="fas fa-user"></i> MY ACCOUNT</a>
+                        <a href="#"><i class="fas fa-clipboard-list"></i> ORDER CARDS</a>
+                        <a href="#"><i class="fas fa-credit-card"></i> CHECKOUT</a>
+                    </div>
+                </li>
+
+            </ul>
+            <div class="nav-icons">
+                <i class="fas fa-bell"></i>
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </div>
+
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Good food makes greate mood</h1>
+            <p>Discover our modern, intuitive navigation system designed for the best user experience.</p>
+            <a href="#" class="btn">Explore Now</a>
+        </div>
+    </section>
+
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-toggle').addEventListener('click', function () {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+
+        // More dropdown for mobile
+        const moreDropdown = document.querySelector('.more-dropdown');
+        if (window.innerWidth <= 768) {
+            moreDropdown.addEventListener('click', function (e) {
+                e.preventDefault();
+                this.classList.toggle('active');
+            });
+        }
+    </script>
+
+    <!-- who we are -->
+    <section class="who we are">
+
+        <h1>WHO WE ARE </h1>
+        <p>Everthing you want to know</p>
+        <div class="group-img">
+            <div class="tex">
+                <img src="./minu-jan-k'mav/pasta-black.jpg" alt="">
+                <h2>FRESH TASTE</h2>
+                <P>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Non harum aperiam, amet debitis
+                    architecto
+                    delectus provident repellat ullam adipisci eius.
+                </P>
+            </div>
+            <div class="tex">
+                <img src="./minu-jan-k'mav/humbuger-1.jpg" alt="">
+                <H2>MADE WITH LOVE</H2>
+                <P>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Non harum aperiam, amet debitis
+                    architecto
+                    delectus provident repellat ullam adipisci eius.
+                </P>
+            </div>
+            <div class="tex">
+                <img src="./minu-jan-k'mav/wine.jpg" alt="">
+                <H2>TASTE THE DIFFERENCE</H2>
+                <P>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Non harum aperiam, amet debitis
+                    architecto
+                    delectus provident repellat ullam adipisci eius.
+                </P>
+            </div>
+            <div class="tex">
+                <img src="./minu-jan-k'mav/cheif.jpg" alt="">
+                <H2>TASTE THE DIFFERENCE</H2>
+                <P>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Non harum aperiam, amet debitis
+                    architecto
+                    delectus provident repellat ullam adipisci eius.
+                </P>
+            </div>
+
+    </section>
+
+    <!-- img content -->
+    <section class="ingredients">
+
+        <img src="./img-baner/tomato-2.png" alt="Tomato" class="ingredient tomato">
+        <img src="./img-baner/m'tes.png" alt="Bell Pepper" class="ingredient pepper">
+
+        <div class="pizza-container">
+            <img src="./img-baner/middle-pizza.png" alt="Pizza" class="pizza">
+        </div>
+
+        <img src="./img-baner/brocoli.png" alt="Broccoli" class="ingredient broccoli">
+        <img src="./img-baner/cheese.png" alt="Cheese" class="ingredient cheese">
+    </section>
+
+    <!-- content img -->
+    <section class="about-section">
+        <img src="./img-baner/egg.png" alt="Pepper Icon" class="decor pepper-icon">
+        <img src="https://i.imgur.com/s3bD5Gy.png" alt="Cheese Icon" class="decor cheese-icon">
+        <img src="./img-baner/left.png" alt="Spinach Leaf" class="decor spinach-icon">
+
+        <div class="about-content">
+            <div class="text-content">
+                <h2>NOT FASTFOOD<br>BUT GOOD FOOD FAST.</h2>
+                <p>
+                    Our menu is a nod to street food vendors who help their customers stay on-the-go by delivering
+                    quick tasty bites.
+                    We incorporated flavors from around the world to offer a unique menu featuring items like Banh
+                    Mi, a flavorful sandwich staple
+                    from Vietnam, and the classic American Burger.
+                </p>
+
+                <div class="signature">
+                    <p class="sig-text">Jean Luke Borland</p>
+                    <span>Founder of XTRA Restaurant</span>
+                </div>
+            </div>
+
+            <div class="image-stack">
+                <img src="./img-baner/resturant.jpg" alt="Restaurant Interior" class="image top">
+                <img src="./img-baner/food.jpg" alt="Food Bowl" class="image bottom">
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Food menus -->
+    <section>
+        <div class="menu">
+            <h1>FOODS MENU</h1>
+            <p>Our menu is a nod to street food vendors who help their customers stay on-the-go by delivering <br>
+                quick tasty bites. We incorporated flavors from around the world to offer.</p>
+        </div>
+    </section>
+
+    <!-- image -->
+    <section class="food">
+        <div class="food-card">
+            <img src="./menu-food/rose-cheicken-1-removebg-preview.png" alt="Appetizer" class="food-img">
+            <h2>Set fry</h2>
+            <p>Our menu is a nod to street food vendors who help their customers stay.</p>
+            <div class="arrow-btn">→</div>
+        </div>
+        <div class="food-card">
+            <img src="./menu-food/fry-potato.png" alt="Appetizer" class="food-img">
+            <h2>Set fry</h2>
+            <p>Our menu is a nod to street food vendors who help their customers stay.</p>
+            <div class="arrow-btn">→</div>
+        </div>
+        <div class="food-card">
+            <img src="./menu-food/stack-removebg-preview.png" alt="Appetizer" class="food-img">
+            <h2>Stack</h2>
+            <p>Our menu is a nod to street food vendors who help their customers stay.</p>
+            <div class="arrow-btn">→</div>
+        </div>
+        <div class="food-card">
+            <img src="./menu-food/vegeterien-removebg-preview.png" alt="Appetizer" class="food-img">
+            <h2>Vegeterian</h2>
+            <p>Our menu is a nod to street food vendors who help their customers stay.</p>
+            <div class="arrow-btn">→</div>
+        </div>
+    </section>
+
+    <!-- pice of pizza  -->
+    <section class="A">
+        <div class="pice of pizza">
+            <img src="./img/left.png" alt="left" class="left">
+            <img src="./img/left.png" alt="left" class="lefts">
+            <img src="./img/pice of pizza.png" alt="pice" class="pices">
+    </section>
+    </div>
+
+    <!-- trandictional -->
+    <section class="trandictional">
+        <img src="./img-gallery/coffee-removebg-preview.png" alt="coffee" class="coffee">
+        <img src="./menu-food/pasta-1.png" alt="pasta" class="pasta">
+
+        <div class="faimly">
+            <h1>TRANDICTIONAL<br>& FAMILY RECIPES</h1>
+            <p>When we opened XTRA Restaurant in June 1982,
+                our vision was to create an unassuming watering hole for the locals. In a town with endless options for
+                bars and lounges, we found it challenging to find a friendly bar with a solid craft beer list,
+                good food, and non-gaming/non-smoking.</p>
+            <div class="btn">
+                <button>More Details</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- visitor -->
+    <div class="containers">
+        <div class="main-btn">
+            <div class="tex">
+                <h1>HAPPY VISITORS</h1>
+                <p class="subtitle">Listen to our customers saying about our foods and quality they’ve already tasted.
+                </p>
+            </div>
+
+            <div class="buttons">
+                <button id="prev">&#8592;</button>
+                <button id="next">&#8594;</button>
+            </div>
+        </div>
+
+
+
+        <div class="slider">
+            <div class="slides" id="slides">
+                <div class="card">
+                    <img src="./img-visitors/vichet.jpg" alt="">
+                    <div class="name">Sat Vichet</div>
+                    <div class="city">Customer from New York</div>
+                    <div class="text">
+                        “We were at The Xtra Restaurant with some clients and had a wonderful evening! The food, the
+                        service, the host — EVERYTHING was perfect!”
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img-visitors/lita.jpg" alt="">
+                    <div class="name">Sok Thalita</div>
+                    <div class="city">Customer from Chicago</div>
+                    <div class="text">
+                        “Everyone had a wonderful time! The food was delicious, and our servers were so friendly and
+                        helpful – we loved them!”
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img-visitors/pilip.jpg" alt="">
+                    <div class="name">Yom Pilip</div>
+                    <div class="city">Customer from Detroit</div>
+                    <div class="text">
+                        “Thank you for dinner last night. It was amazing! I have to say it’s the best meal I have had in
+                        quite some time.”
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img-visitors/rathana.jpg" alt="">
+                    <div class="name">Sokha Rathana</div>
+                    <div class="city">Customer from Chicago</div>
+                    <div class="text">
+                        “My wife and I were absolutely pleased with everything at your place. Your staff was so pleasant
+                        and helpful.”
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img-visitors/siv.JPG" alt="">
+                    <div class="name">San Siv</div>
+                    <div class="city">Customer from Chicago</div>
+                    <div class="text">
+                        “My wife and I were absolutely pleased with everything at your place. Your staff was so pleasant
+                        and helpful.”
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img-visitors/me.jpg" alt="">
+                    <div class="name">Phoeurn Koemseang</div>
+                    <div class="city">Customer from Chicago</div>
+                    <div class="text">
+                        “My wife and I were absolutely pleased with everything at your place. Your staff was so pleasant
+                        and helpful.”
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- our gallery -->
+    <section>
+        <div class="galic">
+            <img src="/img-gallery/element-13.png" alt="galics">
+            <img src="/img-gallery/element-15.png" alt="rice" class="rice">
+        </div>
+    </section>
+    <!--  -->
+
+    <section class="gallery">
+        <h1>OUR GALLERY</h1>
+        <p>See a custom set of pictures that we curated for you to get a little more familiar with XTRA Restaurant inner design and foods we serve.</p>
+        <img src="/img-gallery/gallery.png" alt="">
+    </section>
+
+
+
+</body>
+
+</html>
